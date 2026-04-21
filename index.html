@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Musa Bin Abid — AI Automation Engineer specializing in n8n, API integration, and LLM-powered workflows." />
+  <title>Musa Bin Abid — AI Automation Engineer</title>
+
+  <!-- Fonts: Syne (headings), DM Sans (body), JetBrains Mono (code/labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">MBA<span class="accent">.</span></a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact" class="nav__cta">Let's Talk</a></li>
+      </ul>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile drawer -->
+  <div class="nav__drawer" id="navDrawer" aria-hidden="true">
+    <ul>
+      <li><a href="#about"    class="drawer-link">About</a></li>
+      <li><a href="#projects" class="drawer-link">Projects</a></li>
+      <li><a href="#skills"   class="drawer-link">Skills</a></li>
+      <li><a href="#contact"  class="drawer-link">Let's Talk</a></li>
+    </ul>
+  </div>
+  <div class="nav__overlay" id="navOverlay"></div>
+
+
+  <main>
+
+    <!-- ============================================================
+         HERO
+    ============================================================ -->
+    <section class="hero" id="hero">
+      <!-- Decorative background grid -->
+      <div class="hero__grid" aria-hidden="true"></div>
+      <!-- Glow blob -->
+      <div class="hero__glow" aria-hidden="true"></div>
+
+      <div class="container hero__container">
+
+        <div class="hero__badge">
+          <span class="badge__dot" aria-hidden="true"></span>
+          Available for new projects
+        </div>
+
+        <h1 class="hero__name">Musa<br />Bin Abid</h1>
+
+        <p class="hero__headline">
+          I build <span class="accent">AI-powered automations</span><br />
+          that eliminate manual work.
+        </p>
+
+        <p class="hero__sub">
+          From WhatsApp AI bots to multi-platform workflow systems —&nbsp;I turn
+          repetitive business processes into fully automated pipelines using
+          n8n, LLM APIs, and modern integration tools.
+        </p>
+
+        <div class="hero__actions">
+          <a href="#projects" class="btn btn--primary">View My Work</a>
+          <a href="#contact"  class="btn btn--ghost">Let's Talk</a>
+        </div>
+
+      </div><!-- /container -->
+
+      <div class="hero__scroll" aria-hidden="true">
+        <div class="scroll__line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         ABOUT
+    ============================================================ -->
+    <section class="about" id="about">
+      <div class="container">
+
+        <span class="section__label">About</span>
+
+        <div class="about__grid">
+
+          <div class="about__copy">
+            <h2 class="section__heading">
+              I automate the work<br />that slows businesses down.
+            </h2>
+
+            <p>
+              I'm an AI Automation Engineer focused on n8n, API integration, and
+              LLM-powered workflows. My work is practical — production systems that
+              handle real customer interactions, process hundreds of records, and run
+              without anyone watching.
+            </p>
+            <p>
+              Most engineers build workflows. I build systems that solve a specific
+              business problem and then get out of the way. Whether it's a WhatsApp
+              bot handling bookings autonomously or a pipeline turning raw lead data
+              into a clean CRM — the goal is always the same: less manual work, more
+              reliable outcomes.
+            </p>
+
+            <div class="about__stats">
+              <div class="stat">
+                <span class="stat__num">5+</span>
+                <span class="stat__label">Production<br />Automations</span>
+              </div>
+              <div class="stat">
+                <span class="stat__num">500+</span>
+                <span class="stat__label">Records<br />Per Execution</span>
+              </div>
+              <div class="stat">
+                <span class="stat__num">2+</span>
+                <span class="stat__label">Years<br />Building</span>
+              </div>
+            </div>
+          </div><!-- /copy -->
+
+          <div class="about__visual" aria-hidden="true">
+            <div class="about__card">
+              <p class="about__card-title">Core Stack</p>
+              <div class="about__tags">
+                <span>n8n</span>
+                <span>Make.com</span>
+                <span>WhatsApp API</span>
+                <span>OpenRouter</span>
+                <span>Google Gemini</span>
+                <span>REST APIs</span>
+                <span>Python</span>
+                <span>JavaScript</span>
+                <span>Google Sheets API</span>
+                <span>Prompt Engineering</span>
+              </div>
+            </div>
+          </div>
+
+        </div><!-- /grid -->
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         PROJECTS
+    ============================================================ -->
+    <section class="projects" id="projects">
+      <div class="container">
+
+        <span class="section__label">Work</span>
+        <h2 class="section__heading">Selected Projects</h2>
+        <p class="section__sub">
+          Each project was built to solve a specific business problem,<br />not to demonstrate technical skill.
+        </p>
+
+        <div class="projects__list">
+
+          <!-- ——— Project 01 — WhatsApp AI Booking Assistant (Signature) ——— -->
+          <article class="project project--featured reveal">
+
+            <div class="project__visual">
+              <img src="assets/Simple_Booking.png" alt="WhatsApp AI Booking Assistant — n8n workflow" />
+            </div>
+
+            <div class="project__body">
+              <div class="project__top">
+                <span class="project__num">01</span>
+                <span class="project__badge">Signature Project</span>
+              </div>
+              <h3 class="project__title">WhatsApp AI Booking Assistant</h3>
+              <p class="project__desc">
+                A sports turf venue was losing bookings because manual WhatsApp responses
+                were too slow. I built a fully autonomous AI assistant that handles the
+                entire customer journey — user detection, calendar checks, booking creation
+                and record updates — without a single human touching it. It is live and
+                used by real customers.
+              </p>
+              <div class="project__impact">
+                <span class="impact__dot" aria-hidden="true"></span>
+                Fully autonomous — 0 manual steps, live in production
+              </div>
+              <div class="project__stack">
+                <span>n8n</span>
+                <span>WhatsApp Business Cloud</span>
+                <span>OpenRouter LLM</span>
+                <span>Google Calendar</span>
+                <span>Google Sheets API</span>
+              </div>
+              <div class="project__actions">
+                <a href="https://github.com/musaabidcodes-svg/Whatsapp-AI-Booking-Agent" target="_blank" rel="noopener" class="btn btn--small btn--primary">GitHub →</a>
+              </div>
+            </div>
+
+          </article><!-- /project 01 -->
+
+
+          <!-- ——— Project 02 — Executive Summary Auto-Reporter ——— -->
+          <article class="project reveal">
+
+            <div class="project__visual">
+              <img src="assets/Executive_Summary.png" alt="Executive Summary Auto-Reporter — n8n workflow" />
+            </div>
+
+            <div class="project__body">
+              <div class="project__top">
+                <span class="project__num">02</span>
+              </div>
+              <h3 class="project__title">Executive Summary Auto-Reporter</h3>
+              <p class="project__desc">
+                Management was reading through long ClickUp threads just to get a task
+                status. This pipeline listens for task changes and new comments, feeds the
+                full context to Google Gemini, and sends a concise bullet-point executive
+                summary straight to the management inbox — all within seconds of the update.
+              </p>
+              <div class="project__impact">
+                <span class="impact__dot" aria-hidden="true"></span>
+                Reports generated and delivered in under 30 seconds
+              </div>
+              <div class="project__stack">
+                <span>n8n</span>
+                <span>ClickUp API</span>
+                <span>Google Gemini</span>
+                <span>Gmail API</span>
+              </div>
+              <div class="project__actions">
+                <a href="https://github.com/musaabidcodes-svg/Executive-Clickup-reporter" target="_blank" rel="noopener" class="btn btn--small btn--ghost">GitHub →</a>
+              </div>
+            </div>
+
+          </article><!-- /project 02 -->
+
+
+          <!-- ——— Project 03 — Daily Job Aggregator with AI Personalization ——— -->
+          <article class="project reveal">
+
+            <div class="project__visual">
+              <img src="assets/Daily_Job_Aggregator_with_AI_Personalization.png" alt="Daily Job Aggregator with AI Personalization — n8n workflow" />
+            </div>
+
+            <div class="project__body">
+              <div class="project__top">
+                <span class="project__num">03</span>
+              </div>
+              <h3 class="project__title">Daily Job Aggregator with AI Personalization</h3>
+              <p class="project__desc">
+                Manual job hunting across LinkedIn, Indeed and Naukri wastes hours every
+                day. I built a daily pipeline that scrapes all three platforms at once,
+                normalises the data, removes duplicates, scores each role by relevance,
+                and uses GPT-4o-mini to generate a personalised recruiter message for
+                every high-scoring match.
+              </p>
+              <div class="project__impact">
+                <span class="impact__dot" aria-hidden="true"></span>
+                Runs daily — multi-source scraping + AI-written outreach, hands-free
+              </div>
+              <div class="project__stack">
+                <span>n8n</span>
+                <span>Apify</span>
+                <span>OpenAI (GPT-4o-mini)</span>
+                <span>JavaScript</span>
+                <span>Data Table</span>
+              </div>
+              <div class="project__actions">
+                <a href="https://github.com/musaabidcodes-svg/Daily-Job-Aggregator-with-AI-Personalization" target="_blank" rel="noopener" class="btn btn--small btn--ghost">GitHub →</a>
+              </div>
+            </div>
+
+          </article><!-- /project 03 -->
+
+
+          <!-- ——— Project 04 — Weekly Instagram Video Upload ——— -->
+          <article class="project reveal">
+
+            <div class="project__visual">
+              <img src="assets/Weekly_Instagram_Video_Upload.png" alt="Weekly Instagram Video Upload — n8n workflow" />
+            </div>
+
+            <div class="project__body">
+              <div class="project__top">
+                <span class="project__num">04</span>
+              </div>
+              <h3 class="project__title">Weekly Instagram Video Upload</h3>
+              <p class="project__desc">
+                Posting weekly Instagram content manually eats time that creators don't
+                have. I built a scheduled pipeline that pulls a video from Google Drive
+                every week, prepares the caption and account metadata, and publishes it
+                to Instagram through the Facebook Graph API — with zero manual clicks.
+              </p>
+              <div class="project__impact">
+                <span class="impact__dot" aria-hidden="true"></span>
+                Weekly content posted automatically — no logins, no uploads, no reminders
+              </div>
+              <div class="project__stack">
+                <span>n8n</span>
+                <span>Google Drive API</span>
+                <span>Facebook Graph API</span>
+                <span>Instagram Business</span>
+              </div>
+              <div class="project__actions">
+                <a href="https://github.com/musaabidcodes-svg/Weekly-Instagram-Video-Upload" target="_blank" rel="noopener" class="btn btn--small btn--ghost">GitHub →</a>
+              </div>
+            </div>
+
+          </article><!-- /project 04 -->
+
+
+          <!-- ——— Project 05 — Appointment Booking Automation ——— -->
+          <article class="project reveal">
+
+            <div class="project__visual">
+              <div class="project__placeholder">
+                <span class="placeholder__icon">▶</span>
+                <span>Workflow screenshot coming soon</span>
+              </div>
+            </div>
+
+            <div class="project__body">
+              <div class="project__top">
+                <span class="project__num">05</span>
+              </div>
+              <h3 class="project__title">Appointment Booking Automation</h3>
+              <p class="project__desc">
+                A business was manually transferring every appointment from a Google Sheet
+                to their calendar. I connected the two with conditional validation and
+                timezone-aware parsing, so confirmed bookings automatically create calendar
+                events — with no manual input required.
+              </p>
+              <div class="project__impact">
+                <span class="impact__dot" aria-hidden="true"></span>
+                End-to-end scheduling — zero manual calendar management
+              </div>
+              <div class="project__stack">
+                <span>n8n</span>
+                <span>Google Sheets API</span>
+                <span>Google Calendar API</span>
+              </div>
+              <div class="project__actions">
+                <a href="https://github.com/musaabidcodes-svg/appointment-booking-automation" target="_blank" rel="noopener" class="btn btn--small btn--ghost">GitHub →</a>
+              </div>
+            </div>
+
+          </article><!-- /project 05 -->
+
+        </div><!-- /projects__list -->
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         SKILLS
+    ============================================================ -->
+    <section class="skills" id="skills">
+      <div class="container">
+
+        <span class="section__label">Toolkit</span>
+        <h2 class="section__heading">Core Skills</h2>
+
+        <div class="skills__grid">
+
+          <div class="skill-group">
+            <h4 class="skill-group__title">Automation</h4>
+            <ul>
+              <li>n8n</li>
+              <li>Make.com</li>
+              <li>Webhooks</li>
+              <li>HTTP / REST APIs</li>
+              <li>JSON Processing</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h4 class="skill-group__title">AI & LLMs</h4>
+            <ul>
+              <li>OpenRouter</li>
+              <li>Google Gemini</li>
+              <li>OpenAI API</li>
+              <li>AI Agent Architecture</li>
+              <li>Prompt Engineering</li>
+              <li>Session Memory</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h4 class="skill-group__title">Programming</h4>
+            <ul>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>Django Framework</li>
+              <li>Pandas / NumPy</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h4 class="skill-group__title">Integrations</h4>
+            <ul>
+              <li>WhatsApp Business Cloud</li>
+              <li>Google Sheets API</li>
+              <li>Google Calendar API</li>
+              <li>Apollo API</li>
+              <li>ClickUp API</li>
+              <li>MySQL / MS SQL</li>
+            </ul>
+          </div>
+
+        </div><!-- /skills__grid -->
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CONTACT
+    ============================================================ -->
+    <section class="contact" id="contact">
+      <div class="container">
+
+        <span class="section__label">Contact</span>
+
+        <div class="contact__grid">
+
+          <div class="contact__copy">
+            <h2 class="section__heading">
+              Have a workflow<br />worth automating?
+            </h2>
+            <p>
+              If you're dealing with repetitive manual work, complex API integrations,
+              or want to add AI to your existing processes — let's talk about it.
+            </p>
+
+            <div class="contact__links">
+              <a href="mailto:musaabidcodes@gmail.com" class="contact__link">
+                <span class="contact__link-label">Email</span>
+                <span class="contact__link-value">musaabidcodes@gmail.com</span>
+              </a>
+              <a href="https://github.com/musaabidcodes-svg" target="_blank" rel="noopener" class="contact__link">
+                <span class="contact__link-label">GitHub</span>
+                <span class="contact__link-value">github.com/musaabidcodes-svg</span>
+              </a>
+              <a href="https://linkedin.com/in/musa-bin-abid" target="_blank" rel="noopener" class="contact__link">
+                <span class="contact__link-label">LinkedIn</span>
+                <span class="contact__link-value">linkedin.com/in/musa-bin-abid</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact__action">
+            <a href="mailto:musaabidcodes@gmail.com" class="btn btn--primary btn--large">
+              Send a Message
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>© 2025 Musa Bin Abid</span>
+      <span class="footer__tagline">Built for results, not recognition.</span>
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
